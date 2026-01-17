@@ -15,3 +15,5 @@ feedback/
 # OS/Editor noise
 .DS_Store
 .vscode/
+
+data/
