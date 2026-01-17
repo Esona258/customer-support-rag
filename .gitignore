@@ -1,0 +1,17 @@
+# Virtual environment
+venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Vector store artifacts (can be rebuilt)
+vector_store/
+feedback/
+
+# OS/Editor noise
+.DS_Store
+.vscode/
